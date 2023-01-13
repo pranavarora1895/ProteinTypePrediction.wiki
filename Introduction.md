@@ -1,0 +1,9 @@
+Membrane proteins are among the most incredible proteins directly involved in vital cellular functions. It stands to reason why a wide range of investigations has been done about this group's functionality. Regarding the importance of the membrane proteins group, suffice it to say that recent drugs could target around 50 percent of membrane proteins[2,3], and 20–30 percent of entire genes in the majority of genomes encode membrane proteins[1]. Using traditional experiments to identify the types of membrane proteins is most reliable; however, they also have several defects, such as low efficiency and high cost [4]. 
+Membrane proteins have been classified into two main groups: integral and peripheral. The peripheral proteins have the enzyme role and are mostly water solvents. In contrast, integral membrane proteins are water insolvent. Integral membrane proteins can also be classified into two major groups: transmembrane and anchored membrane proteins. Transmembrane proteins pass through the width of the Lipid bilayer. Due to the number of times the protein passes the membrane, they are labeled as single-pass and multi-pass.
+Moreover, single-pass proteins were distinguished into two groups depending on whether the protein's C-terminus is on the cytoplasmic or extracellular side. Anchored membrane proteins bind to the Lipid bilayer via a particular anchor. This anchor could be Glycosyl Phosphatidyl Inositol (GPI) or Prenyl groups[5](Figure. 1 and Figure.2).
+Although multi-dimensional discrete wavelet analysis is a possible and handy technique for these problems, there is no study based on this technique yet. Our goal is to establish a stable, reliable, and extendable predictive model to classify membrane proteins.
+
+![download](https://user-images.githubusercontent.com/48170643/212435211-90ccd42b-a268-464f-90a0-bbbab0293409.png)
+
+
+<center>Figure.1. The five different structural classes of integral membrane proteins
